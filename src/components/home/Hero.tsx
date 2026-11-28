@@ -56,7 +56,7 @@ export default function Hero() {
         </h1>
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="mt-6 max-w-md text-lg text-white/90 md:text-xl">
           Ton{" "}
-          <span className="relative inline-block min-w-[5.5ch] font-bold text-yellow">
+          <span className="relative inline-block font-bold text-yellow">
             <motion.span key={w} initial={{ y: 18, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="inline-block">
               {WORDS[w]}
             </motion.span>
