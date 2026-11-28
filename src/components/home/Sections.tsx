@@ -47,19 +47,41 @@ export function Stats() {
     <section className="relative bg-cream py-20 md:py-28">
       <div className="dx-dots absolute inset-0 opacity-40" />
       <div className="relative mx-auto max-w-7xl px-5 md:px-8">
-        <Reveal className="max-w-3xl">
-          <p className="font-hand text-2xl text-red">Le concept</p>
-          <h2 className="dx-title mt-1 text-[clamp(48px,7vw,104px)]">
-            <SplitWords text="les plats de chez nous," />
-            <span className="text-red">
-              <SplitWords text="la vitesse du fast-food" delay={0.2} />
+        <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_1fr]">
+          <Reveal>
+            <p className="font-hand text-2xl text-red">Le concept</p>
+            <h2 className="dx-title mt-1 text-[clamp(48px,7vw,104px)]">
+              <SplitWords text="les plats de chez nous," />
+              <span className="text-red">
+                <SplitWords text="la vitesse du fast-food" delay={0.2} />
+              </span>
+            </h2>
+            <p className="mt-6 max-w-2xl text-lg text-night/70">
+              Foutou, placali, garba, alloco, sauces… servis comme dans un fast-food moderne : rapidement, avec une hygiène irréprochable et à prix accessible. Le nom vient du nouchi : chez nous,
+              <b> « dabali »</b>, c&apos;est la restauration rapide. Nos clients ? Ce sont les <b>Dabasseurs</b>.
+            </p>
+          </Reveal>
+          <Reveal delay={0.15} className="relative mx-auto w-full max-w-[560px]">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[40px] shadow-[0_40px_80px_-40px_rgba(110,5,7,.7)] md:rotate-[2deg]">
+              <Image src="/media/real/presentoir-sauces.jpg" alt="Les sauces du jour au comptoir Dabali Xpress" fill sizes="(max-width:1024px) 90vw, 40vw" className="object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-night/60 via-transparent to-transparent" />
+              <p className="absolute bottom-5 left-5 right-5 font-hand text-3xl leading-tight text-yellow">Les sauces du jour, au comptoir</p>
+            </div>
+            <Image
+              src="/media/cut/foutou.webp"
+              alt="Foutou et sauce"
+              width={726}
+              height={703}
+              sizes="260px"
+              className="absolute -left-3 -top-10 w-[46%] animate-float drop-shadow-[0_30px_30px_rgba(70,0,0,.45)] md:-left-16"
+            />
+            <span className="absolute -right-3 top-[38%] rotate-6 rounded-2xl bg-yellow px-4 py-3 dx-upper text-lg leading-none text-night shadow-xl md:-right-8">
+              hygiène
+              <br />
+              irréprochable
             </span>
-          </h2>
-          <p className="mt-6 max-w-2xl text-lg text-night/70">
-            Foutou, placali, garba, alloco, sauces… servis comme dans un fast-food moderne : rapidement, avec une hygiène irréprochable et à prix accessible. Le nom vient du nouchi : chez nous,
-            <b> « dabali »</b>, c&apos;est la restauration rapide. Nos clients ? Ce sont les <b>Dabasseurs</b>.
-          </p>
-        </Reveal>
+          </Reveal>
+        </div>
         <div className="mt-14 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
           {items.map((it, i) => (
             <Reveal key={it.l} delay={i * 0.08} className={`relative overflow-hidden rounded-[28px] p-6 md:p-8 ${i % 2 ? "bg-night text-white" : "bg-red text-white"}`}>

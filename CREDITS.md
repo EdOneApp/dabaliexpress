@@ -66,3 +66,6 @@ Photos publiques de l'enseigne et de ses restaurants, reprises pour cette maquet
 - `poulet-frit.jpg` : https://images.unsplash.com/photo-1569058242253-92a9c755a0ec
 - `grill-plate.jpg` : https://images.unsplash.com/photo-1702827482755-cb3c3fdef0c7
 - `grill-platter-2.jpg` : https://images.unsplash.com/photo-1665400808116-f0e6339b7e9a
+
+## Plats détourés (`public/media/cut/`)
+Détourés localement avec Vision (macOS) via `scripts/cutout.swift`, à partir des photos ci-dessus : `alloco` et `poisson-braise` viennent des photos réelles Dabali Xpress, les autres des photos Unsplash du même nom.
