@@ -1,0 +1,12 @@
+/node_modules
+/.next/
+/out/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.env*
+# Original supplied files kept locally only
+/legendes.mp3
+/Dabali_Xpress_Brief_Site.pdf
+/picked-ids.txt
+assets-src/
